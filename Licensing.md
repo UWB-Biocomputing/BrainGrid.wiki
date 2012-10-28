@@ -13,8 +13,6 @@ To keep things short we are free to use this code as is with our open source pro
 (NOTE: there is a TinyXML2 that is slightly lighter weight, faster, and fewer dependency; not really a big deal but thought I would point it out).
 
 
-License
-
 _TinyXML is released under the zlib license:_
 _This software is provided 'as-is', without any express or implied warranty. In no event will the authors be held liable for any damages arising from the use of this software._
 
