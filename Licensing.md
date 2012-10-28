@@ -1,9 +1,11 @@
-ParamContainer:
+**ParamContainer**:
+
 downloaded from: [ParamContainer](http://www.biorainbow.com/paramcontainer/index.php)
 
 At the top of this page owners say that people are free to use the code as they see fit. I tried to inquire further by emailing them but the email is no longer active. I feel there will be no issues in including this as is with our open source project.
 
-TinyXML:
+**TinyXML**:
+
 downloaded from:
 [TinyXML](http://www.grinninglizard.com/tinyxml/)
 
