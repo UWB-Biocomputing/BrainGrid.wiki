@@ -1,6 +1,4 @@
-I created a Google Groups forum. It is a place where we can communicate and collaborate. 
-
-Here is the URL:
+I created a Google Groups forum. It is a place where we can communicate and collaborate. Here is the URL:
 
 ###<https://groups.google.com/forum/#!forum/uwb-braingrid>
 
