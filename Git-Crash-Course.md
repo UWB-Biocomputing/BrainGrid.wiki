@@ -1,4 +1,3 @@
-
 ## Introduction:
 
 This crash course is not designed to be comprehensive by any stretch of the imagination.  Entire courses could be structured around teaching Git.  The goal here is to provide you just enough understanding that you can get started.
@@ -42,6 +41,7 @@ Here are some common commands you will likely need:
 |git push     |	Pushes all commits in your local repository to the repository at "origin"                |
 |git pull     |	Pulls the latest changes from the repository at "origin" to your local repository        |
 |git branch   |	Lists the current branches on your local repository.<sub>1</sub>                         |
+|git branch --all| Lists all branches in the repository (even ones not checked out)                      |
 |git log      |	Shows the commit history to the current branch                                           |
 |git checkout |	Checks out the specified branch.                                                         |
 |git merge    |	Merges the specified branch into the currently checked out branch                        |
