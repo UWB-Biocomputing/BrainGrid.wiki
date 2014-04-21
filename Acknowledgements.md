@@ -6,3 +6,7 @@ The BrainGrid project has been designed, coded and refactored by multiple indivi
 * Chris Burgess
 * Derek McLean
 * Hugo Ribeiro
+
+
+
+[[Home]]   
