@@ -80,7 +80,7 @@ In Linux the universal interface is text; it is passed around and modified in an
 ls | grep "foo"
 ```
 
-What the above is doing is sending the standard output of the "ls" command to the standard input of the `grep` command.  The grep command is then searching the input for the substring "foo."  You can chain any number of programs together in this way.  Remember "cin" and "cout" in C++? These are the exact samething.
+What the above is doing is sending the standard output of the `ls` command to the standard input of the `grep` command.  The grep command is then searching the input for the substring "foo."  You can chain any number of programs together in this way.  Remember `cin` and `cout` in C++? These are the exact same thing.
 
 To dump the output of a program to a file you would use the redirect command such as the following:
 
@@ -88,18 +88,18 @@ To dump the output of a program to a file you would use the redirect command suc
 ls > directory-list.txt
 ```
 
-This will send the list of the files and folders in the current working directory to a file called "directory-list.txt".  Now, this will send anything indiscriminantly, but let's say you wanted to get a bit more specific.  Say you wrote a program that printed some messages to standard error and others to standard out.  You could independently redirect each of these to a separate file.  "2>" will redirect standard error, and "1>" will redirect standard out.
+This will send the list of the files and folders in the current working directory to a file called "directory-list.txt".  Now, this will send anything indiscriminately, but let's say you wanted to get a bit more specific.  Say you wrote a program that printed some messages to standard error and others to standard out.  You could independently redirect each of these to a separate file.  `2>` will redirect standard error, and `1>` will redirect standard out.
 
 ```Shell
 ./foo 1> foo.out 2> foo.err
 ```
 
-The above, will send the standard output to a file called "foo.out" and the standard error to a file called "foo.err".  Simple enough :-).
+The above, will send the standard output to a file called `foo.out` and the standard error to a file called `foo.err`.  Simple enough :-).
 
 
 ## Directories and the Filesystem
 #### Main Overview of the Filesystem 
-The filesystem of Linux is quite different from that of Windows.  Linux does not have a 'C' drive or 'D' drive, instead everything is a file (yes, even directories are a type of file).  The root of any Linux filesystem is simply '/'.  Yup, that's it, no fancy "C:\" here!  Another important note is that files don't get installed to their own directory, and there is a good reason for this.  In the golden days of Unix, disk space was especially limited so programs shared all libraries.  Two programs need the ncurses library? That's fine, we only need one copy of ncurses.  This means that disk space is saved by eliminating duplicate pieces of software.  The obvious downside is that all software must use the same library(ies).  Also, it is difficult to have multiple versions of the same file on your computer.  We will see this later when we go over installing CUDA.  Now, what are the important libraries?  The ones you will most likely be concerned with are as follows:
+The filesystem of Linux is quite different from that of Windows.  Linux does not have a 'C' drive or 'D' drive, instead everything is a file (yes, even directories are a type of file).  The root of any Linux filesystem is simply `/`.  Yup, that's it, no fancy `C:\` here!  Another important note is that files don't get installed to their own directory, and there is a good reason for this.  In the golden days of Unix, disk space was especially limited so programs shared all libraries.  Two programs need the `ncurses` library? That's fine, we only need one copy of `ncurses`.  This means that disk space is saved by eliminating duplicate pieces of software.  The obvious downside is that all software must use the same library(ies).  Also, it is difficult to have multiple versions of the same file on your computer.  We will see this later when we go over installing CUDA.  Now, what are the important libraries?  The ones you will most likely be concerned with are as follows:
 
 | Directory | Description |
 |-----------:|:--------------------------------------------------------------|
@@ -112,23 +112,23 @@ The filesystem of Linux is quite different from that of Windows.  Linux does not
 |/dev       |This is the "device" directory.  Your disk may likely be mounted to /dev/sda1 and your optical drive will likely be mounted to /dev/sr0. |
 
 #### Directory Delimiter
-A few notes on directories.  First notice that all directory separations are the forward slash '/'.  This is due to the backslash '\' character being reserved for escaping characters.  
+A few notes on directories.  First notice that all directory separations are the forward slash `/`.  This is due to the backslash `\` character being reserved for escaping characters.  
 
 #### Directory and File Naming (Case, Spaces, and Style)
-Note a that the directory names in the previous list are all lower case.  This raises two points: first, directories are case sensitive; second, *nix gurus hate to press the Shift key.  No really, they're lower-case to make typing easier.  It's a style I definitely recommend adhering to.  Finally, try to avoid spaces in file names.  This is not verboten, but avoiding spaces will, in general, make your life easier.  You see, if you create a directory called "foo bar" and then try to change directory into it with the following command:
+Note a that the directory names in the previous list are all lower case.  This raises two points: first, directories are case sensitive; second, *nix gurus hate to press the Shift key.  No really, they're lower-case to make typing easier.  It's a style I definitely recommend adhering to.  Finally, try to avoid spaces in file names.  This is not verboten, but avoiding spaces will, in general, make your life easier.  You see, if you create a directory called `foo bar` and then try to change directory into it with the following command:
 
 ```Shell
 cd foo bar
 ```
 
-It will fail miserably.  This assumes of course that the directory "foo bar" already exists; creating it in that above fashion would also fail.  Now to get around this you either need to put the entire directory path in quotes, or escape the space with the backslash character.  See the following for examples of each.
+It will fail miserably.  This assumes of course that the directory `foo bar` already exists; creating it in that above fashion would also fail.  Now to get around this you either need to put the entire directory path in quotes, or escape the space with the backslash character.  See the following for examples of each.
 
 ```Shell
 mkdir "foo bar"
 cd foo\ bar
 ```
 
-I recommend using the minus character `-` as separator between multi-word names.  The obvious alternative is the underscore character '_' (hehehe, looks like a face :P), but we here at BrainGrid would like to avoid carpal-tunnel syndrome.  I mean let's face it, does anybody actually like pressing the Shift key?  It's either an awkward pinkey stretch, or a hand movement the could otherwise be avoided by just sticking with a simple '-' character.  
+I recommend using the minus character `-` as separator between multi-word names.  The obvious alternative is the underscore character '_' (hehehe, looks like a face :P), but we here at BrainGrid would like to avoid carpal-tunnel syndrome.  I mean let's face it, does anybody actually like pressing the Shift key?  It's either an awkward pinky stretch, or a hand movement the could otherwise be avoided by just sticking with a simple '-' character.  
 
 
 #### Directory Shortcuts
@@ -142,11 +142,11 @@ Here are a few directory shortcuts.  You have already seen essentially how they 
 
 
 #### Line Endings
-The endings in Linux are a bit different than those on Windows.  Linux uses '\\n' the newline character to end a line.  Windows uses '\\r\\n' the carriage return followed by a new line to end a line in a file.  While most text editors are smart enough to know the difference and automatically adjust, there are some that don't.  As a result a file created on Windows when opened on Linux may appear to have extra blank lines added in.  Conversely, a file created on Linux and then opened on Windows may appear to have now new lines at all, making the full text of the document on a single line.
+The endings in Linux are a bit different than those on Windows.  Linux uses `\\n` the newline character to end a line.  Windows uses `\\r\\n` the carriage return followed by a new line to end a line in a file.  While most text editors are smart enough to know the difference and automatically adjust, there are some that don't.  As a result a file created on Windows when opened on Linux may appear to have extra blank lines added in.  Conversely, a file created on Linux and then opened on Windows may appear to have now new lines at all, making the full text of the document on a single line.
 
 
 ## Useful Commands (Programs)
-If you've been introduced to Linux before you've probably been told to "run command x" or "run command y"; you've been lied to!  Well, kinda.  These "commands" are really just tiny programs... Actually, many of them are quite large and complex such as gcc.  Anyways, without further adoo, I present to you a list of the most useful (according to me) Linux commands!  Note each one will have a more detailed description and examples so that you will be sure to not be lost.
+If you've been introduced to Linux before you've probably been told to `run command x` or `run command y`; you've been lied to!  Well, kinda.  These "commands" are really just tiny programs... Actually, many of them are quite large and complex such as gcc.  Anyways, without further adoo, I present to you a list of the most useful (according to me) Linux commands!  Note each one will have a more detailed description and examples so that you will be sure to not be lost.
 
 |Command |Description|
 |----------|--------------------------------------------------------------------|
@@ -172,15 +172,15 @@ If you've been introduced to Linux before you've probably been told to "run comm
 |chown     | Changes the ownership of a file                                    |
 |tar       | Archiver for files                                                 |
 
-Just a quick reminder on the way commands are presented.  The command is always prefaced by "$ ".  This is just to show that you are executing the command as a regular user, nothing more.
+Just a quick reminder on the way commands are presented.  The command is always prefaced by ` $ `.  This is just to show that you are executing the command as a regular user, nothing more.
 
 #### cd
-This is the change directory command, and will change into either a relative or absolute directory.  An absolute directory will always begin with the forward slash '/', and a relative directory will never begin with the forward slash character.  This will hold true for all programs.
+This is the change directory command, and will change into either a relative or absolute directory.  An absolute directory will always begin with the forward slash `/`, and a relative directory will never begin with the forward slash character.  This will hold true for all programs.
 
 ```Shell
 $ cd ../		# changes into the parent directory
 $ cd ~			# changes directory into your home directory
-$ cd ~/foo-bar	        # changes into a directory called "foo-bar" located in your home directory
+$ cd ~/foo-bar  # changes into a directory called "foo-bar" located in your home directory
 $ cd ../bar		# changes into a sibling directory called "bar"
 ```
 
@@ -189,8 +189,8 @@ This is the list command.  It will list the contents of the current working dire
 
 ```shell
 $ ls		# Lists the current directory
-$ ls -l	        # Lists the current directory with additional information about each file / folder
-$ ls -a	        # Lists the current directory including hidden files and folders
+$ ls -l	    # Lists the current directory with additional information about each file / folder
+$ ls -a	    # Lists the current directory including hidden files and folders
 $ ls -al	# Combines the above two commands to provide a detailed list of all files and folders in the current working directory
 ```
 
@@ -226,7 +226,7 @@ This is the remove command.  In general, it is only designed to work on files, b
 
 
 ```Shell
-$ mkdir foo			# Creates a directory called foo
+$ mkdir foo			    # Creates a directory called foo
 $ touch foo/bar.txt		# Creates a file called "bar.txt" inside "foo"
 $ touch foo/foo.txt		# Creates a file called "foo.txt" inside "foo"
 $ rm foo/bar.txt		# Removes the file "bar.txt" inside "foo"
@@ -238,13 +238,13 @@ $ rm -rf foo			# Recursively removes the directory "foo" as well as all sub-fold
 This is the create directory command, and it does just that.  If you don't specify the "-p" flag, then this command will fail if the parent directory does not exist.
 
 ```Shell
-$ mkdir foo		# Creates the directory "foo"
+$ mkdir foo		    # Creates the directory "foo"
 $ mkdir -p bar/foo	# Creates two directories; the parent "bar" and the child "foo"
 ```
 
 
 #### rmdir
-This is the remove directory command and is a little redundant with the "rm" command.  It will fail if the specified directory is not empty.  There is a long flag """"--"""ignore-fail-on-non-empty", but it's easier just to do "rm -rf".
+This is the remove directory command and is a little redundant with the "rm" command.  It will fail if the specified directory is not empty.  There is a long flag `""""--"""ignore-fail-on-non-empty"`, but it's easier just to do ` rm -rf `.
 
 ```Shell
 $ mkdir foo		# Create directory foo
@@ -259,7 +259,7 @@ $ touch foo.txt		# Creates the file "foo.txt"
 ```
 
 #### man
-This is the manual command.  It will allow you to look up the documentation associated with almost any installed program.  Except the "cd" command above, you should be able to view the documentation for any of these commands.
+This is the manual command.  It will allow you to look up the documentation associated with almost any installed program.  Except the `cd` command above, you should be able to view the documentation for any of these commands.
 
 ```Shell
 $ man mkdir
@@ -267,13 +267,13 @@ $ man firefox
 ```
 
 #### make
-This is the GNU make utility.  It will process a Makefile and the targets within.  If no target is specified, it will run the first target in the file; usually this is "all", but it doesn't have to be.  Targets are allowed to specify additional targets.  Common targets include "all" and "clean".  Additionally, you do not need to have your Makefile called "Makefile"; it can be called whatever you like, this is just the default.  The following will use BrainGrid as an example.  
+This is the GNU make utility.  It will process a Makefile and the targets within.  If no target is specified, it will run the first target in the file; usually this is `all`, but it doesn't have to be.  Targets are allowed to specify additional targets.  Common targets include `all` and `clean`.  Additionally, you do not need to have your Makefile called `Makefile`; it can be called whatever you like, this is just the default.  The following will use BrainGrid as an example.  
 
 ```Shell
 $ make growth    	# Makes the target "growth"
-$ make			# Makes the first target in the Makefile
-$ make all		# Makes the target "all" which in our case is redundant with just calling "make"
-$ make clean	        # Makes the target "clean" which in our program will clean up any files generated by issuing a different call to "make".
+$ make			    # Makes the first target in the Makefile
+$ make all		    # Makes the target "all" which in our case is redundant with just calling "make"
+$ make clean	    # Makes the target "clean" which in our program will clean up any files generated by issuing a different call to "make".
 ```
 
 
@@ -295,12 +295,11 @@ sftp> put bar.txt	# Takes the file "bar.txt" from the local machine and uploads 
 ```
 
 #### screen
-The screen command essentiall runs a screen manager.  It is useful for a variety of reasons, but for our purposes it will allow us to run the BrainGrid simulation on a remote computer and then log out without interrupting the simulation.
+The screen command essential runs a screen manager.  It is useful for a variety of reasons, but for our purposes it will allow us to run the BrainGrid simulation on a remote computer and then log out without interrupting the simulation.
 
 ```Shell
 $ screen		# Starts a new screen.
-$ detach		# Detaches the current screen.  Alternately you may press the following keys: "Ctrl + a" followed by "Ctrl + d"
-
+$ detach		# Detaches the current screen. Alternately you may press the following keys: "Ctrl + a" followed by "Ctrl + d"
 $ screen -r 	# Reattaches a previously detached screen.  Should not be used within a currently running screen.
 ```
 
@@ -317,7 +316,7 @@ The find command will recursively search the given path for the given file or fo
 
 ```Shell
 $ find ~/ -name foo.txt		# Searchs all folders in you home directory and outputs a file or folder with name "foo.txt"
-$ find ~/			# Recursively prints out all files in the home directory.
+$ find ~/			         # Recursively prints out all files in the home directory.
 ```
 
 
@@ -340,7 +339,7 @@ $ `echo ls`		# The backquotes here say to take the string output from the echo c
 ```
 
 #### chmod
-The chmod command changes the mode of a file, and can be used in a number of different ways.  The mode is essentially the permissions of a file (read, write and execute).  Each file has 9 permissions bits.  These are visible with the "ls -l" command.  The 9 bits are "rwxrwxrwx".  The first three bits are the user bits, the second group is the group bits, and the third group bits.  It looks like this: "rwx|rwx|rwx|"""-->""" owner|group|other".  Each set of bits specifies what each "group" is allowed to do with the file.  Thus you can make a file only executable by the user (owner), or make a file read-only to everyone.  There are a number of ways to change the permissions to include masking with a decimal number.  This way allows you to specify in more detail who can do what.
+The chmod command changes the mode of a file, and can be used in a number of different ways.  The mode is essentially the permissions of a file (read, write and execute).  Each file has 9 permissions bits.  These are visible with the `ls -l` command.  The 9 bits are `rwxrwxrwx`.  The first three bits are the user bits, the second group is the group bits, and the third group bits.  It looks like this: `rwx|rwx|rwx|"""-->"" owner|group|other`.  Each set of bits specifies what each "group" is allowed to do with the file.  Thus you can make a file only executable by the user (owner), or make a file read-only to everyone.  There are a number of ways to change the permissions to include masking with a decimal number.  This way allows you to specify in more detail who can do what.
 
 ```Shell
 $ chmod +x foo.txt		# Makes the file "foo.txt" executable by everyone
@@ -361,7 +360,7 @@ $ chown -R john bar		# Recursively sets the owner of directory "bar" and all of 
 ```
 
 #### tar
-Tar stands for tape archive, and is from the days when backups were primarily done to tapes.  Actually, tapes are still one of the best archiving formats as they have the greatest information density, but I digress.  Essentially, tar will make many files into one.  It is almost always used in conjunction with a compression utility such as gzip (no that's not a typo).  They are also referred to as tarballs.  A compressed tarball will likely have one of the following extenstions: "tar.gz" or "tar.bz" or "tar.bz2".  The order of the flags matters!  For example, when compressing a folder, if you place the "-f" flag anywhere else, it will fail.  The "-f" flag forces compression with the gzip utility.
+Tar stands for tape archive, and is from the days when backups were primarily done to tapes.  Actually, tapes are still one of the best archiving formats as they have the greatest information density, but I digress.  Essentially, tar will make many files into one.  It is almost always used in conjunction with a compression utility such as gzip (no that's not a typo).  They are also referred to as tarballs.  A compressed tarball will likely have one of the following extenstions: `tar.gz` or `tar.bz` or `tar.bz2`.  The order of the flags matters!  For example, when compressing a folder, if you place the `-f` flag anywhere else, it will fail.  The `-f` flag forces compression with the gzip utility.
 
 ```Shell
 $ tar -xvzf foo.tar.gz			# This will extract the tarball "foo.tar.gz" to the directory "foo"
