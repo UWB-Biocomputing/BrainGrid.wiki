@@ -26,6 +26,26 @@
 * GitHub
 * MATLAB
 
+
+
+**Linux Distributions**    
+Upon downloading and extracting the contents of the project, the following steps should be followed to run the simulation.   
+* In a terminal window, navigate to the main project folder.   
+* Run the `|make growth|` command, which will compile the entire project.      
+* Upon completion, run the command `|./growth -t <input file>|` where `|<input file>|` is the full address of the configuration file, examples of which were in the `|config|` folder.   
+* The program will then run and display the current step and epoc of the simulation. The output of the simulation (after the end of the simulation) will be saved in the `|output|` folder.    
+
+
+**Advanced Use**   
+Use of the UNIX command `|screen|` is recommended in order to allow the process to run in the background. As the simulation is running, the `|Ctrl+A and D|` keys will detach the currently running screen. The simulation will continue running in the background, while recording the output of the simulation to the seperate screen. At this point the user is free to log out of the machine.  To resume viewing the seperate screen, log back into the machine and use the command `|screen -r|`.  This reattaches the screen.  As you might imagine using the unix `|screen|` tool is essential to running the simulation on a remote machine. 
+
+For advanced users, the GCC compiler offers multiple optimization options that may provide some additional speed boost for the CPU-side simulation. It is recommended that, for each level of optimization, the output be verified against less optimized output. The BrainGrid team **DOES NOT** recommend using any optimization levels above -02. This level of optimization seems to be unstable, and does not seem to maintain consistent output results.   
+
+**Microsoft Windows**   
+TODO
+
+
+
 ### Tools  
 
 #### Installing CUDA
