@@ -22,30 +22,22 @@
 * Microsoft Windows
 * Linux Distributions
 
-**Running the simulator**  
-To run the simulator, invoke the exe you just built. BrainGrid requires at least one parameter:
-./growth -t input.xml. 
-This input file provides simulation parameters and the name of the output file. If you wish to provide the output file name on the command line, you can use this syntax:
-* ./growth -t input.xml -o output.xml.
-* “-w” option specifies the name of an output file, which saves the memory image of neurons, synapses, firing rate, and radii of the final state.
-* “-r” option specifies the name of an input files, which was saved by “-w” option. When the option is added, the simulator restores the previous state and continues simulation. 
-* “-d” option is for the GPU version only, and specifies the device ID of GPU. 
-* “-s” option specifies the name of stimulus input file that provides parameters for external stimulus input.
-
-
 **Tools**
 * GitHub
 * MATLAB
 
 
 
-**Linux Distributions**    
+**Running the simulator**    
 Upon downloading and extracting the contents of the project, the following steps should be followed to run the simulation.   
 * In a terminal window, navigate to the main project folder.   
-* Run the `|make growth|` command, which will compile the entire project.      
-* Upon completion, run the command `|./growth -t <input file>|` where `|<input file>|` is the full address of the configuration file, examples of which were in the `|config|` folder.   
-* The program will then run and display the current step and epoc of the simulation. The output of the simulation (after the end of the simulation) will be saved in the `|output|` folder.    
-
+* Run the make growth the command `./growth -t <input file>` where `<input file>` is the full address of the configuration file, examples of which were in the `config` folder.   
+* The program will then run and display the current step and epoc of the simulation. The output of the simulation (after the end of the simulation) will be saved in the `output` folder.    
+* If you wish to provide the output file name on the command line, you can use this syntax: `./growth -t <input file> -o <output file>`.
+* “-w” option specifies the name of an output file, which saves the memory image of neurons, synapses, firing rate, and radii of the final state.
+* “-r” option specifies the name of an input files, which was saved by “-w” option. When the option is added, the simulator restores the previous state and continues simulation. 
+* “-d” option is for the GPU version only, and specifies the device ID of GPU. 
+* “-s” option specifies the name of stimulus input file that provides parameters for external stimulus input.
 
 **Advanced Use**   
 Use of the UNIX command `|screen|` is recommended in order to allow the process to run in the background. As the simulation is running, the `|Ctrl+A and D|` keys will detach the currently running screen. The simulation will continue running in the background, while recording the output of the simulation to the seperate screen. At this point the user is free to log out of the machine.  To resume viewing the seperate screen, log back into the machine and use the command `|screen -r|`.  This reattaches the screen.  As you might imagine using the unix `|screen|` tool is essential to running the simulation on a remote machine. 
