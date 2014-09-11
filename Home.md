@@ -128,7 +128,7 @@ Additional information can be found here:
 
 #### Other Tools
 
-
+[[Neurons Layout Editor]]   
 [[Linux Crash Course]]   
 [[Getting Things Running]]    
 
