@@ -22,6 +22,17 @@
 * Microsoft Windows
 * Linux Distributions
 
+**Running the simulator**  
+To run the simulator, invoke the exe you just built. BrainGrid requires at least one parameter:
+./growth -t input.xml. 
+This input file provides simulation parameters and the name of the output file. If you wish to provide the output file name on the command line, you can use this syntax:
+* ./growth -t input.xml -o output.xml.
+* “-w” option specifies the name of an output file, which saves the memory image of neurons, synapses, firing rate, and radii of the final state.
+* “-r” option specifies the name of an input files, which was saved by “-w” option. When the option is added, the simulator restores the previous state and continues simulation. 
+* “-d” option is for the GPU version only, and specifies the device ID of GPU. 
+* “-s” option specifies the name of stimulus input file that provides parameters for external stimulus input.
+
+
 **Tools**
 * GitHub
 * MATLAB
