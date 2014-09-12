@@ -47,7 +47,57 @@ For advanced users, the GCC compiler offers multiple optimization options that m
 **Microsoft Windows**   
 TODO
 
+**File Formats**   
+Stimulus Input File   
+* Stimulus input parameters are specified by a stimulus input parameter file (xml format), which is specified by ‘-s’ option. 
+* In the file, stimulus input method is specified. 
+* Currently, two stimulus methods, SInputRegular and SInputPoisson, are implemented. 
+* For the SInputRegular stimulus input method, the stimulus input is a sequence of pulses, which are defined by duration, interval, sync, wave or async, and values. 
+* For the SInputPoisson stimulus input method, the stimulus input is a Poisson spike train injected to input synapse layer, which is defined by mean firing rate and synaptic weight. 
+* Followings are the example of these files. 
 
+```
+<?xml version="1.0" standalone=no?>
+<!-- Parameter file for the timulus input -->
+<!-- The stimulus input is a seaqunce of pulses, which are defined by duration, interval, and values -->
+<InputParams>
+   <!-- Input Method -->
+   <IMethod name="SInputRegular"/>
+
+   <!-- duration and interval in second -->
+   <IntParams duration="0.010" interval="0.990" sync="no"/>
+   <!-- values in ampere -->
+   <!-- The 10x10 values are used to fill NxN neurons matrix -->
+    <!-- 0   1   2   3   4   5   6   7   8   9 -->
+   <Values>
+    <I>
+        0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+        0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+        0.0 0.0 0.0 1e-8 0.0 0.0 0.0 1e-8 0.0 0.0
+        0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+        0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+        0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+        0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+        0.0 0.0 1e-8 0.0 0.0 0.0 0.0 1e-8 0.0 0.0
+        0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+        0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+    </I>
+    </Values>
+</InputParams>
+```
+
+```
+<?xml version="1.0" standalone=no?>
+<!-- Parameter file for the stimulus input -->
+<!-- The stimulus input is a Poisson spike train, which are defined by mean firing rate, and synapse weight -->
+<InputParams>
+   <!-- Input Method -->
+   <IMethod name="SInputPoisson"/>
+
+   <!-- mean firing rate and synapse weight -->
+   <IntParams fr_mean="100" weight="25"/>
+</InputParams>
+```
 
 ### Tools  
 
@@ -124,11 +174,10 @@ Additional information can be found here:
 **MatLab**    
 >For users with MathWork's MATLAB, a subfolder is included with the some sample files that correctly parse BrainGrid's output for use in MATLAB. The project currently only supports output generation during the end of the simulation, but pseudo real-time output may be implemented in the future.
 
- 
+ **[[Neurons Layout Editor]]**   
 
 #### Other Tools
-
-[[Neurons Layout Editor]]   
+ 
 [[Linux Crash Course]]   
 [[Getting Things Running]]    
 
