@@ -53,7 +53,7 @@ Stimulus Input File
 * In the file, stimulus input method is specified. 
 * Currently, two stimulus methods, SInputRegular and SInputPoisson, are implemented. 
 * For the SInputRegular stimulus input method, the stimulus input is a sequence of pulses, which are defined by duration, interval, sync, wave or async, and values. 
-* For the SInputPoisson stimulus input method, the stimulus input is a Poisson spike train injected to input synapse layer, which is defined by mean firing rate and synaptic weight. 
+* For the SInputPoisson stimulus input method, the stimulus input is a Poisson spike train injected to input synapse layer, which is defined by mean firing rate, synaptic weight, and a mask (optional). 
 * Followings are the example of these files. 
 
 ```
@@ -96,6 +96,11 @@ Stimulus Input File
 
    <!-- mean firing rate and synapse weight -->
    <IntParams fr_mean="100" weight="25"/>
+
+   <!-- optional mask that is a list of neurons. Only specified neurons will get stimulus input -->
+   <Masks>
+    <LayoutFiles maskNListFileName="SInputPoisson/maskNList.xml" />
+   </Masks>
 </InputParams>
 ```
 
