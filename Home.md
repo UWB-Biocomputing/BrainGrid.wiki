@@ -48,6 +48,57 @@ For advanced users, the GCC compiler offers multiple optimization options that m
 TODO
 
 **File Formats**   
+Configuration File   
+* The configuration file provides simulation parameters, the name of the output file, and the name of layout files.
+* The name of the output file is specified in `OutputParams stateOutputFileName`. 
+* The extension of the output file might be ".xml" or ".h5", and xml or hdf5 format of the output file will be generated. 
+* The name of layout files  for active, inhibitory, and probed (optional) neurons lists are specified in `LayoutFiles activeNListFileName, inhNListFileName, and probedNListFileName` respectively.
+* Following is an example.
+
+```
+<?xml version="1.0" standalone=no?>
+<!-- Parameter file for for the DCT growth modeling -->
+<!-- This file holds constants, not state information -->
+<SimParams>
+   <!-- Parameters for LSM -->
+   <LsmParams frac_EXC="0.9" starter_neurons="0.10"/>
+   <!-- size of pool of neurons [x y z] -->
+   <PoolSize x="10" y="10" z="1"/>
+   <!-- Interval of constant injected current -->
+   <Iinject min="13.5e-09" max="13.5e-09"/>
+   <!-- Interval of STD of (gaussian) noise current -->
+   <Inoise min="1.0e-09" max="1.5e-09"/>
+   <!-- Interval of firing threshold -->
+   <Vthresh min="15.0e-03" max="15.0e-03"/>
+   <!-- Interval of asymptotic voltage -->
+   <Vresting min="0.0" max="0.0"/>
+   <!-- Interval of reset voltage -->
+   <Vreset min="13.5e-03" max="13.5e-03"/>
+   <!-- Interval of initial membrance voltage -->
+   <Vinit min="13.0e-03" max="13.0e-03"/>
+   <!-- Starter firing threshold -->
+   <starter_vthresh min="13.565e-3" max="13.655e-3"/>
+   <!-- Starter reset voltage -->
+   <starter_vreset min="13.0e-3" max="13.0e-3"/>
+   <!-- Growth parameters -->
+   <GrowthParams epsilon="0.60" beta="0.10" rho="0.0001" targetRate="1.0" minRadius="0.1" startRadius="0.4"/>
+   <!-- Simulation Parameters -->
+   <SimParams Tsim="100.0" numSims="600" maxFiringRate="200" maxSynapsesPerNeuron="200"/>
+
+  <OutputParams stateOutputFileName="results/tR_1.0--fE_0.90_historyDump.xml"/>
+
+  <!-- Random seed - set to zero to use /dev/random -->
+  <Seed value="1" />
+
+  <!-- If FixedLayout is present, the grid will be laid out according to the positions below, rather than randomly based on LsmParams -->
+  <FixedLayout>
+    <LayoutFiles activeNListFileName="NList/activeNList_0.10.xml" inhNListFileName="NList/inhNList_0.90.xml"
+     probedNListFileName="NList/probedNList.xml"/>
+  </FixedLayout>
+
+</SimParams>
+```
+
 Stimulus Input File   
 * Stimulus input parameters are specified by a stimulus input parameter file (xml format), which is specified by ‘-s’ option. 
 * In the file, stimulus input method is specified. 
