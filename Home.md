@@ -54,7 +54,7 @@ Stimulus Input File
 * Currently, two stimulus methods, SInputRegular and SInputPoisson, are implemented. 
 * For the SInputRegular stimulus input method, the stimulus input is a sequence of pulses, which are defined by duration, interval, sync, wave or async, and values. 
 * For the SInputPoisson stimulus input method, the stimulus input is a Poisson spike train injected to input synapse layer, which is defined by mean firing rate, synaptic weight, and a mask (optional). 
-* Followings are the example of these files. 
+* Followings are examples. 
 
 ```
 <?xml version="1.0" standalone=no?>
