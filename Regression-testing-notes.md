@@ -33,6 +33,8 @@ Radius history identical for both simulations, except for endogenously active ne
 ### Fumitaka KawasakiEdited  Sep 03
 I confirmed that using the 12/16 2013 code and modified:
 
+_Note: The difference of the results were made after the commit on Aug 8, 2014, Implemented external stimulus input. There are two reasons that caused the difference_.
+
 1. Changed the default precision from double to single (BGTypes.h).
 2. Changed the following code (LIFSingleThreadModel.cpp, cleanupSim()):
 
