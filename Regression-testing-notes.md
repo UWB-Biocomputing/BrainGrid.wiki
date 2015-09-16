@@ -35,6 +35,7 @@ I confirmed that using the 12/16 2013 code and modified:
 
 1. Changed the default precision from double to single (BGTypes.h).
 2. Changed the following code (LIFSingleThreadModel.cpp, cleanupSim()):
+
             for (int i = 0; i < neurons.totalSpikeCount[neuron_index]; i++) {
                 DEBUG_MID (cout << i << " ";);
                 int idx1 = static_cast<int>( static_cast<double>( pSpikes[i] ) * sim_info.deltaT );
@@ -44,6 +45,7 @@ I confirmed that using the 12/16 2013 code and modified:
                 //int idx2 = pSpikes[i] * sim_info.deltaT * 100;
                 m_conns->spikesHistory[idx2] = m_conns->spikesHistory[idx2] + 1.0;
             }
+
 3. Run w/ test-medium.xml 
 4. Got the identical results of the r-s-c version
 
