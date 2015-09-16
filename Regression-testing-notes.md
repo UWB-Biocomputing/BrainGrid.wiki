@@ -48,6 +48,8 @@ _Note: The difference of the results were made after the commit on Aug 8, 2014, 
                 m_conns->spikesHistory[idx2] = m_conns->spikesHistory[idx2] + 1.0;
             }
 
+_Note: Single precision (float) gives you 23 bits of significand, 8 bits of exponent, and 1 sign bit. Double precision (double) gives you 52 bits of significand, 11 bits of exponent, and 1 sign bit. Therefore, single precision can only handle 2^23 = 8,388,608 simulation steps or 8 epochs (1 epoch = 100s, 1 simulation step = 0.1ms)._
+
 3. Run w/ test-medium.xml 
 4. Got the identical results of the r-s-c version
 
