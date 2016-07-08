@@ -238,4 +238,52 @@ Additional information can be found here:
 [[Getting Things Running]]    
 
 [Udacity Introduction to Parallel Programming](https://www.udacity.com/course/cs344)   
-[Udacity Introduction to Parallel Programming Wiki](https://www.udacity.com/wiki/cs344)   
+[Udacity Introduction to Parallel Programming Wiki](https://www.udacity.com/wiki/cs344)
+
+
+
+#### ---- WIKI IN PROGRESS ----
+[Insert LOGO Here]
+
+1. <a href="#what">What Is BrainGrid?</a>
+1. <a href="#purpose">What Is BrainGrid For?</a>
+1. <a href="#problem">What Problem Does BrainGrid Solve?</a>
+1. <a href="#principles">What Science?? Principles Underlie BrainGrid?</a>
+1. <a href="#how">How Does BrainGrid Accomplish Its Goals?</a>
+
+<a name="what" />
+## What Is BrainGrid?
+
+BrainGrid is an open-source neural-network simulator that is intended to aid scientists and researchers by providing prebuilt code that can be easily modified to fit different models. The program also offers the ability to easily transition to a GPU-centered model with little additional work, and providing a potential speedup of up to a twentieth of the original runtime.
+
+#### History of BrainGrid
+
+The project began as an attempt to reduce the runtime of a simulation of a Leaky Integrate-and-Fire with more than a thousand neurons from two-thousand hours to a much more manageable runtime. Therefore, the program by default comes with a Leaky Integrate-and-Fire simulation preprogrammed.
+
+#### Future of Brain Grid 
+TODO: where is this going
+
+<a name="purpose" />
+## What Is BrainGrid For?
+
+BrainGrid is designed to do the following:
+*Simulate neurons and do science stuff 
+
+<a name="problem" />
+## What Problem Does BrainGrid Solve?
+
+Talk about speed up on gpus 
+***
+![alt text](https://github.com/UWB-Biocomputing/BrainGrid/blob/refactor-stable-cuda/doc/images/SpeedComparison.PNG?raw=true "Speed Comparison")
+
+<a name="principles" />
+## What Science? Principles Underlie BrainGrid?
+
+Insert Neuro science theory?
+
+<a name="how" />
+## How Does BrainGrid Accomplish Its Goals?
+
+BrainGrid does this by:
+* 
+Learn more about [[How It Works]] and [[How To Use]]. 
