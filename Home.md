@@ -248,7 +248,7 @@ Additional information can be found here:
 1. <a href="#what">What Is BrainGrid?</a>
 1. <a href="#purpose">What Is BrainGrid For?</a>
 1. <a href="#problem">What Problem Does BrainGrid Solve?</a>
-1. <a href="#principles">What Science?? Principles Underlie BrainGrid?</a>
+1. <a href="#principles">What Scientific Principles Underlie BrainGrid?</a>
 1. <a href="#how">How Does BrainGrid Accomplish Its Goals?</a>
 
 <a name="what" />
@@ -274,8 +274,7 @@ BrainGrid is designed to do the following:
 
 Talk about speed up on gpus 
 ***
-![alt text](https://github.com/UWB-Biocomputing/BrainGrid/blob/refactor-stable-cuda/doc/images/SpeedComparison.PNG?raw=true "Speed Comparison")
-
+[[https://github.com/UWB-Biocomputing/BrainGrid/blob/main/doc/images/SpeedComparison.PNG]]
 <a name="principles" />
 ## What Science? Principles Underlie BrainGrid?
 
