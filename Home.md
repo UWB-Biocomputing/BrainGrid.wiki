@@ -242,8 +242,8 @@ Additional information can be found here:
 
 
 
-#### ---- WIKI IN PROGRESS ----
-[Insert LOGO Here]
+# ---- WIKI IN PROGRESS ----
+[[https://github.com/UWB-Biocomputing/BrainGrid/blob/main/doc/logos/rsz_logo.png|height=500px|width=500px]]
 
 1. <a href="#what">What Is BrainGrid?</a>
 1. <a href="#purpose">What Is BrainGrid For?</a>
