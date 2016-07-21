@@ -261,10 +261,8 @@ BrainGrid is an open-source spiking neural network simulator that is intended to
 
 BrainGrid is designed to do the following:
 1. Simulate spiking neural networks with built-in models (leaky integrate and fire, Izhikevich)
-
-2. Provide a framework to make it easier to code models of your own
-
-3. Make these models FAST - provide code to make it easy to migrate models to single or multiple GPUs, providing a huge speedup from single or multi-threaded host-side models.
+1. Provide a framework to make it easier to code models of your own
+1. Make these models FAST - provide code to make it easy to migrate models to single or multiple GPUs, providing a huge speedup from single or multi-threaded host-side models.
 
 <a name="problem" />
 ## What Problem Does BrainGrid Solve?
