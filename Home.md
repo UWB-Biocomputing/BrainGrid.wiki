@@ -250,6 +250,7 @@ Additional information can be found here:
 1. <a href="#problem">What Problem Does BrainGrid Solve?</a>
 1. <a href="#principles">What Scientific Principles Underlie BrainGrid?</a>
 1. <a href="#how">How Does BrainGrid Accomplish Its Goals?</a>
+1. <a href="#limitations">What are the limitations?</a>
 
 <a name="what" />
 ## What Is BrainGrid?
@@ -282,3 +283,9 @@ Insert Neuro science theory?
 BrainGrid does this by:
 * 
 Learn more about [[How It Works]] and [[How To Use]]. 
+
+<a name="limitations" />
+## Limitations
+
+Although BrainGrid is designed to be easy to use and fast to simulate with, it does have some limitations. First, and perhaps most importantly: it uses CUDA for GPU coding. So if you want to use BrainGrid for migrating your model to a GPU, your GPU HAS TO BE NVIDIA. And the GPU has to be CUDA compliant. Check NVIDIA's website for an up-to-date list of CUDA-compliant devices: [[https://developer.nvidia.com/cuda-gpus]].
+Second, the shape of the network has to be a two-dimensional rectangle. No 3D model support quite yet, and no irregular webs or cones, etc., just good old-fashioned rectangular networks of neurons.
