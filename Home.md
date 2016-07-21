@@ -254,20 +254,15 @@ Additional information can be found here:
 <a name="what" />
 ## What Is BrainGrid?
 
-BrainGrid is an open-source neural-network simulator that is intended to aid scientists and researchers by providing prebuilt code that can be easily modified to fit different models. The program also offers the ability to easily transition to a GPU-centered model with little additional work, and providing a potential speedup of up to a twentieth of the original runtime.
-
-#### History of BrainGrid
-
-The project began as an attempt to reduce the runtime of a simulation of a Leaky Integrate-and-Fire with more than a thousand neurons from two-thousand hours to a much more manageable runtime. Therefore, the program by default comes with a Leaky Integrate-and-Fire simulation preprogrammed.
-
-#### Future of Brain Grid 
-TODO: where is this going
+BrainGrid is an open-source spiking neural network simulator that is intended to aid scientists and researchers by providing prebuilt code that can be easily modified to fit different models. The program also offers the ability to easily transition to a GPU-centered model with little additional work, which can provide a potential speedup of up to a twentieth of the original runtime.
 
 <a name="purpose" />
 ## What Is BrainGrid For?
 
 BrainGrid is designed to do the following:
-*Simulate neurons and do science stuff 
+1. Simulate spiking neural networks with built-in models (leaky integrate and fire, Izhikevich)
+2. Provide a framework to make it easier to code models of your own
+3. Make these models FAST - provide code to make it easy to migrate models to single or multiple GPUs, providing a huge speedup from single or multi-threaded host-side models.
 
 <a name="problem" />
 ## What Problem Does BrainGrid Solve?
