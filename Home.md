@@ -269,7 +269,7 @@ BrainGrid is designed to do the following:
 <a name="problem" />
 ## What Problem Does BrainGrid Solve?
 
-Talk about speed up on gpus 
+BrainGrid is a framework for quickly implementing potentially GPU-sped-up spiking neural networks. If you have a mathematical model for a spiking neural network, or if you have an idea for one, BrainGrid will provide you with a quick way of getting that network implemented in code and running on CPUs or GPUs.
 ***
 [[https://github.com/UWB-Biocomputing/BrainGrid/blob/main/doc/images/SpeedComparison.PNG]]
 <a name="principles" />
