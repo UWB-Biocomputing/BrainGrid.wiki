@@ -271,14 +271,14 @@ BrainGrid is designed to do the following:
 
 BrainGrid is a framework for quickly implementing potentially GPU-sped-up spiking neural networks. If you have a mathematical model for a spiking neural network, or if you have an idea for one, BrainGrid will provide you with a quick way of getting that network implemented in code and running on CPUs or GPUs.
 ***
-[[https://github.com/UWB-Biocomputing/BrainGrid/blob/main/doc/images/SpeedComparison.PNG]]
 <a name="principles" />
-## What Science? Principles Underlie BrainGrid?
+## What Scientific Principles Underlie BrainGrid?
 
-Insert Neuro science theory?
+BrainGrid is a framework for spiking neural networks, which are neural networks in which the neurons model differential equations to mimic biological activity. Specifically, the differential equations that model these neurons model their activity over time such that, in a given time bin, the neuron either spikes (fires an action potential) or doesn't.
 
 <a name="how" />
 ## How Does BrainGrid Accomplish Its Goals?
+
 
 BrainGrid does this by:
 * 
