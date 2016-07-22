@@ -1,5 +1,4 @@
 ### Information on BrainGrid  
-[[About BrainGrid]]   
 [[Acknowledgements]]  
 [[FAQ]]   
 
