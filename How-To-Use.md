@@ -5,36 +5,29 @@ BrainGrid is designed to be as easy to use as possible, but given its scope and 
 1. NVIDIA! If you want your simulator to run on GPUs, you MUST use an NVIDIA GPU that is CUDA capable. Check this list: [[https://developer.nvidia.com/cuda-gpus]]. Of course, BrainGrid is totally open source, so if you really wanted, you COULD make an OpenCL version and use that. But for the speedups that we desire, we found that CUDA was the most reasonable way to go.
 1. LINUX! Currently, BrainGrid only works on linux. Any distro that supports GNU-Make and your chosen NVIDIA graphics card (if going the GPU route) should work.
 
-### What You Will Need (read: Which Software)
-In order to run BrainGrid and the additional utilities you will need the following software:
-* GNU/Linux<sub>1</sub>
-* Python <sub>2</sub>
+### Necessary Software
+In order to run BrainGrid, you will need the following software:
+* Linux (probably any distro is fine)
 * CUDA
 * Matlab or Octave
-* Vim<sub>3</sub>
-
-<sub>1. We want to appease the great Richard Stallman, it's "GNU/Linux" not just Linux!</sub>
-
-<sub>2. This is for running some of the scripts</sub>
-
-<sub>3. If you're going to be doing any remote editing, then a terminal based editor is a necessity.  An alternative to Vim is Nano. </sub>
-
 
 ### Cloning the BrainGrid Repository
 
-Chances are if you're reading this, then you've already managed to clone our repository.  But we here at BrainGrid don't like to be presumptuous.  Maybe somebody just passed this along to you. Or maybe you figured out that the documentation was essentially a single self-contained HTML file with a Wiki engine written completely in Javascript and that you didn't need to clone the whole repository to get at it; so instead you chose to download this one file clinging to the hope that we would explain how to clone the repository. Well, here it is!
+In order to get started with BrainGrid, you will need to build it from scratch, which means getting its source.
+
 ```
 $ git clone https://github.com/UWB-Biocomputing/BrainGrid
 ```
 
 
 ## Running BrainGrid
-To run the single threaded simulation just follow these steps
 
-1. Change into the BrainGrid folder 
+As a quick start and sanity test, run a small, prepackaged simulation. Follow these steps:
+
+1. Change into the BrainGrid folder (assuming you ran git clone from the home directory).
 `$ cd ~/BrainGrid`
 
-2. Check out the stable refactored branch 
+2. Check out the stable refactored branch.
 `$ git checkout refactor-stable`
 
 3. Compile the single threaded branch
