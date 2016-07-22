@@ -1,4 +1,4 @@
-*** **What version of CUDA does the project currently support?**
+* **What version of CUDA does the project currently support?**
 
 BrainGrid currently (as of July 2016) should support any version of CUDA as long as your GPU works with it.
 
