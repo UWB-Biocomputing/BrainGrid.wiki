@@ -8,8 +8,8 @@ BrainGrid is designed to be as easy to use as possible, but given its scope and 
 ### Necessary Software
 In order to run BrainGrid, you will need the following software:
 * Linux (probably any distro is fine)
-* CUDA
-* Matlab or Octave
+* CUDA (only if you intend to use the GPU functionaility)
+* Matlab or Octave (only if you want to view the output files using our scripts)
 
 ### Cloning the BrainGrid Repository
 
@@ -21,6 +21,8 @@ $ git clone https://github.com/UWB-Biocomputing/BrainGrid
 
 
 ## Running BrainGrid
+
+### Quick Start/Sanity Test
 
 As a quick start and sanity test, run a small, prepackaged simulation. Follow these steps:
 
