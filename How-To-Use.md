@@ -27,13 +27,10 @@ As a quick start and sanity test, run a small, prepackaged simulation. Follow th
 1. Change into the BrainGrid folder (assuming you ran git clone from the home directory).
 `$ cd ~/BrainGrid`
 
-2. Check out the stable refactored branch.
-`$ git checkout refactor-stable`
-
-3. Compile the single threaded branch
+2. Compile the single threaded branch
 `$ make growth`
 
-4. Run it with one of our numerous test files 
+3. Run it with one of our numerous test files 
 `$ ./growth -t ./config/test.xml`
 
 If you're running BrainGrid remotely, then you may very well be interested in the `screen` command.  This is of course only if you have an aversion to watching text scrolling past your screen for the better part of two-weeks, or if you have a potentially unstable network connection.  If neither of these things applies to you, then by all means skip this section, otherwise read on!
