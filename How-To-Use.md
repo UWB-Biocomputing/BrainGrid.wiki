@@ -85,9 +85,9 @@ We will be going through this in a few steps:
 Ready? Okay.
 
 
-## Setting up a model and simulation
+# Setting up a model and simulation
 
-# Config files
+## Config files
 
 There are two config files needed to run a simulation on BrainGrid:
 
