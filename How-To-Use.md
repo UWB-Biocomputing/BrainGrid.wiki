@@ -64,7 +64,8 @@ The `screen` command will essentially allow you to start a simulation and then d
 6. Detach the screen by pressing the following key combinations:
 `"Ctrl+A"`  then `"Ctrl+D"`
 
-7. Allow the simulation to run to completion (may take some time)
+7. Allow the simulation to run as long as you want. During this time, you can log out without any problem.
 
-8. Reattach the screen
+8. Reattach the screen whenever you want to check in on it.
 `$ screen -r`
+If it isn't done yet, detach again and come back later!
