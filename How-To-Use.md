@@ -111,7 +111,7 @@ Notice the `<!-- Parameter file for the DCT growth modeling -->` Anything that f
 
 On to the actual parameters.
 
-The first set of parameters that BrainGrid expects out of this file is stored in the SimInfoParams node. Here you must specify the:
+The first set of parameters that BrainGrid expects out of this file is stored in the SimInfoParams node. These parameters are required no matter what your model is. Here you must specify the:
 
 * **PoolSize**: the three dimensional grid of neurons' parameters - expects an x (how many neurons are on the x axis), a y (how many neurons are on the y axis) and a z (not currently used). These three numbers together form a network of neurons that is x by y by z neurons (though in reality, the z dimension is not currently implemented).
 * **SimParams**: the time configurations - expects a Tsim, which is how much time the simulation is simulating (in seconds) and a numSims, which is how many times to run the simulation (each simulation cycle picks up where the previous one left off)
@@ -119,5 +119,8 @@ The first set of parameters that BrainGrid expects out of this file is stored in
 * **Seed**: a random seed for the random generator.
 * **OutputParams**: requires stateOutputFileName, which is where the simulator will store the output file.
 
+The next set of parameters is the ModelParams. These parameters are specific to your model. Later, when we go through the "from scratch" example (where you will code up your own model using C++ to provide utmost flexibility), you will specify what goes here. But for now, we are using a built in model - specifically LIF (leaky integrate and fire), just to see what's expected. You must specify the:
 
-
+* **NeuronsParams**: This is an XML node in and of itself, which requires several items:
+** **Iinject**: The interval of constant injected current. The number of seconds between each injection of current (TODO: Don't know exactly what this is: what neurons are getting this as input??)
+** **Inoise**: 
