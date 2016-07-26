@@ -66,7 +66,5 @@ The `screen` command will essentially allow you to start a simulation and then d
 
 7. Allow the simulation to run to completion (may take some time)
 
-8. Reattach the screen<sub>1</sub>
+8. Reattach the screen
 `$ screen -r`
-
-<sub>1. This command reattaches the last screen that was detached.  It should also be noted that if you let it run to complet</sub>
