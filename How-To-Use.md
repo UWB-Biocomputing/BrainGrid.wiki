@@ -31,7 +31,7 @@ As a quick start and sanity test, run a small, prepackaged simulation. Follow th
 
 2. Unless you have the necessary HDF5 stuff installed, go into the Makefile and set CUSEHDF5 to "no" rather than "yes".
 
-2. Compile the single threaded branch
+2. Compile the single threaded version
 `$ make growth`
 
 3. Run it with one of our numerous test files 
