@@ -38,7 +38,9 @@ As a quick start and sanity test, run a small, prepackaged simulation. Follow th
 `$ ./growth -t ./validation/test-small.xml`
 **Note:** The run time of this test is small-ish on a fast computer (maybe a couple minutes), but this particular test also doesn't do much. The output will be mostly nothing - but it shouldn't crash or give you anything weird. If you want to run a real test, you could use test-small-connected.xml, but be warned: using the single threaded version of this (or any larger test) will result in hours of waiting, but the output will be much more interesting. You can take a look at the next section on Screen for how to deal with these wait times.
 
-If you're running BrainGrid remotely, then you may very well be interested in the `screen` command.  This is of course only if you have an aversion to watching text scrolling past your screen for the better part of two-weeks, or if you have a potentially unstable network connection.  If neither of these things applies to you, then by all means skip this section, otherwise read on!
+## Screen
+
+When you run a simulation with BrainGrid, you may not want to wait around for it to run to completion. This is especially true if running it remotely (such as on a server). To help with this, you can use the built in 'screen' command in Linux.
 
 The `screen` command will essentially allow you to start a simulation and then detach it so that it runs in the background.  This has the huge advantage of allowing you to log out of the server you are remotely connected to.  
 
