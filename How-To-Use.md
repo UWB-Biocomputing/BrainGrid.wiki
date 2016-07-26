@@ -99,4 +99,8 @@ First, we are going to go through using a built-in model. This is by far the eas
 
 If on the other hand, you have a more complicated model in mind - such as using different types of neurotransmitters, then you will have to get your hands dirty writing some C++ code. Don't worry though, I'll walk you through that too.
 
+#### Using a built in model
+
+Let's go through the steps required to use a built-in model.
+
 Take a look at validation/test-tiny.xml. This is a typical example of a model configuration file that you must give to BrainGrid. This type of file is mandatory - BrainGrid won't run without specifying model parameters.
