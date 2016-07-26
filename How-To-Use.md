@@ -109,4 +109,13 @@ You can see that this file is a pretty standard XML file. It has tags that speci
 
 Notice the `<!-- Parameter file for the DCT growth modeling -->` Anything that follows that pattern (i.e., `<!-- blah blah blah -->` is a comment, and won't have any effect on anything. It is good practice to comment stuff in helpful, far-seeing ways.
 
+On to the actual parameters.
+
+The first set of parameters that BrainGrid expects out of this file is stored in the SimInfoParams node. Here you must specify the:
+
+* PoolSize: the three dimensional grid of neurons' parameters - expects an x (how many neurons are on the x axis), a y (how many neurons are on the y axis) and a z (not currently used). These three numbers together form a network of neurons that is x by y by z neurons (though in reality, the z dimension is not currently implemented).
+* SimParams: the time configurations - expects a Tsim (which is... ???) and a numSims (which is... ???)
+* SimConfig: the maxFiringRate of a neuron and the maxSynapsesPerNeuron (the limitations of the simulation). Note the rate is in Hz.
+* Seed: a random seed for the random generator.
+* OutputParams: requires stateOutputFileName, which is where the simulator will store the output file.
 
