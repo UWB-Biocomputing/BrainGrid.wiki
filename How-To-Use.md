@@ -75,8 +75,11 @@ If it isn't done yet, detach again and come back later!
 Now that you have run through a quick test and made sure you have a working BrainGrid repository, it is time to learn how to use it!
 
 We will be going through this in a few steps:
+
 1. First, we will look at how to implement a quick and dirty model and simulation parameters, which will involve putting together all the files that BrainGrid uses as inputs.
+
 1. Second, we will configure BrainGrid to use a GPU (you've already seen how to do it with a single thread). And then we will run the simulation.
+
 1. Lastly, we will collect BrinGrid's output and examine a few ways one might actually visualize the data.
 
 Ready? Okay.
