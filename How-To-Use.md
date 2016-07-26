@@ -59,12 +59,12 @@ The `screen` command will essentially allow you to start a simulation and then d
 `$ screen`
 
 5. Start the Simulation
-`$ ./growth -t ./config/test.xml`
+`$ ./growth -t ./validation/test-small-connected.xml`
 
 6. Detach the screen by pressing the following key combinations:
 `"Ctrl+A"`  then `"Ctrl+D"`
 
-7. Allow the simulation to run to completion *cue crickets*
+7. Allow the simulation to run to completion (may take some time)
 
 8. Reattach the screen<sub>1</sub>
 `$ screen -r`
