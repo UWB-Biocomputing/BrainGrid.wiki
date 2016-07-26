@@ -105,4 +105,4 @@ Let's go through the steps required to use a built-in model.
 
 Take a look at validation/test-tiny.xml. This is a typical example of a model configuration file that you must give to BrainGrid. This type of file is mandatory - BrainGrid won't run without specifying model parameters. So even if you plan on writing your own model from "scratch", you may want to read this section anyway.
 
-You can see that this file is a pretty standard XML file. It has tags that specify what each section is, like <SimInfoParams> and end tags that end said section, like </SimInfoParams>
+You can see that this file is a pretty standard XML file. It has tags that specify what each section is, like `<SimInfoParams>` and end tags that end said section, like `</SimInfoParams>`.
