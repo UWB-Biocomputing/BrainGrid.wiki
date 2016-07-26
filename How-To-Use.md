@@ -70,7 +70,7 @@ The `screen` command will essentially allow you to start a simulation and then d
 `$ screen -r`
 If it isn't done yet, detach again and come back later!
 
-## Walkthrough
+# Walkthrough
 
 Now that you have run through a quick test and made sure you have a working BrainGrid repository, it is time to learn how to use it!
 
@@ -83,4 +83,6 @@ We will be going through this in a few steps:
 1. Lastly, we will collect BrinGrid's output and examine a few ways one might actually visualize the data.
 
 Ready? Okay.
+
+
 
