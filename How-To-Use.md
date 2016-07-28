@@ -138,3 +138,7 @@ The next set of parameters is the ModelParams. These parameters are specific to 
 
 * **GrowthParams**: The growth parameters for this simulation. The mathematics behind epsilon, beta, and rho can be found [TODO]. The targetRate is TODO, and the minRadius, and startRadius should be self-explanatory.
 
+
+* **Layout Params**: Another node to populate. Its only parameter is:
+
+* **FixedLayoutParams**: As you can see from the helpful comment, the simulator will use this if specified, rather than randomly placing the neurons.
