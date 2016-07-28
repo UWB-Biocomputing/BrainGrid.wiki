@@ -122,8 +122,7 @@ The first set of parameters that BrainGrid expects out of this file is stored in
 The next set of parameters is the ModelParams. These parameters are specific to your model. Later, when we go through the "from scratch" example (where you will code up your own model using C++ to provide utmost flexibility), you will specify what goes here. But for now, we are using a built in model - specifically LIF (leaky integrate and fire), just to see what's expected. You must specify the:
 
 * **NeuronsParams**: This is an XML node in and of itself, which requires several items:
-
-+ **Iinject**: The interval of constant injected current. The number of seconds between each injection of current (TODO: Don't know exactly what this is: what neurons are getting this as input??)
+    + **Iinject**: The interval of constant injected current. The number of seconds between each injection of current (TODO: Don't know exactly what this is: what neurons are getting this as input??)
 + **Inoise**: Describes the background (noise) current, if you want some in your experiment (simulates realistic settings). TODO
 + **Vthresh**: The threshold membrane voltage that must be reached before a neuron fires.
 + **Vresting**: The resting membrane potential of a neuron.
