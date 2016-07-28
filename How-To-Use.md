@@ -123,22 +123,19 @@ The next set of parameters is the ModelParams. These parameters are specific to 
 
 * **NeuronsParams**: This is an XML node in and of itself, which requires several items:
 
-* **Iinject**: The interval of constant injected current. The number of seconds between each injection of current (TODO: Don't know exactly what this is: what neurons are getting this as input??)
-* **Inoise**: Describes the background (noise) current, if you want some in your experiment (simulates realistic settings). TODO
-* **Vthresh**: The threshold membrane voltage that must be reached before a neuron fires.
-* **Vresting**: The resting membrane potential of a neuron.
-* **Vreset**: TODO
-* **Vinit**: TODO
-* **starter_vthresh**: TODO
-* **starter_vreset**: TODO
++ **Iinject**: The interval of constant injected current. The number of seconds between each injection of current (TODO: Don't know exactly what this is: what neurons are getting this as input??)
++ **Inoise**: Describes the background (noise) current, if you want some in your experiment (simulates realistic settings). TODO
++ **Vthresh**: The threshold membrane voltage that must be reached before a neuron fires.
++ **Vresting**: The resting membrane potential of a neuron.
++ **Vreset**: TODO
++ **Vinit**: TODO
++ **starter_vthresh**: TODO
++ **starter_vreset**: TODO
 
 * **SynapsesParams**: Another node that should be populated - though you'll note in this particular example, we aren't specifying anything about the synapses.
 
 * **ConnectionsParams**: Another node to populate. Its parameters are as follows:
-
-* **GrowthParams**: The growth parameters for this simulation. The mathematics behind epsilon, beta, and rho can be found [TODO]. The targetRate is TODO, and the minRadius, and startRadius should be self-explanatory.
-
++ **GrowthParams**: The growth parameters for this simulation. The mathematics behind epsilon, beta, and rho can be found [TODO]. The targetRate is TODO, and the minRadius, and startRadius should be self-explanatory.
 
 * **Layout Params**: Another node to populate. Its only parameter is:
-
-* **FixedLayoutParams**: As you can see from the helpful comment, the simulator will use this if specified, rather than randomly placing the neurons.
++ **FixedLayoutParams**: As you can see from the helpful comment, the simulator will use this if specified, rather than randomly placing the neurons.
