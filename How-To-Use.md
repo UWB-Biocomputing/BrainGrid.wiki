@@ -40,7 +40,7 @@ As a quick start and sanity test, run a small, prepackaged simulation. Follow th
 
 ## Screen
 
-When you run a simulation with BrainGrid, you may not want to wait around for it to run to completion. This is especially true if running it remotely (such as on a server). To help with this, you can use the built in 'screen' command in Linux.
+When you run a simulation with BrainGrid, you may not want to wait around for it to run to completion. This is especially true if running it remotely. To help with this, you can use the built in 'screen' command in Linux.
 
 The `screen` command will essentially allow you to start a simulation and then detach it so that it runs in the background.  This has the huge advantage of allowing you to log out of the server you are remotely connected to.  
 
