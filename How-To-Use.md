@@ -26,7 +26,7 @@ $ git clone https://github.com/UWB-Biocomputing/BrainGrid
 
 As a quick start and sanity test, run a small, prepackaged simulation. Follow these steps:
 
-1. Change into the BrainGrid folder (assuming you ran git clone from the home directory).
+1. Change into the BrainGrid folder:
 `$ cd ~/BrainGrid`
 
 2. Unless you have the necessary HDF5 stuff installed, go into the Makefile and set CUSEHDF5 to "no" rather than "yes".
