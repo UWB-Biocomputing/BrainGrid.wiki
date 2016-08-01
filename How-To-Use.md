@@ -29,7 +29,7 @@ As a quick start and sanity test, run a small, prepackaged simulation. Follow th
 1. Change into the BrainGrid folder:
 `$ cd ~/BrainGrid`
 
-2. Unless you have the necessary HDF5 stuff installed, go into the Makefile and set CUSEHDF5 to "no" rather than "yes".
+2. Unless you have the necessary HDF5 stuff installed, go into the Makefile and set CUSEHDF5 to "no" rather than "yes" (HDF5 is useful for making the data analysis easier for Matlab, which has native HDF5 support, after a simulation - especially a very long one; but it is fine to use the default XML output if that's what you want).
 
 2. Compile the single threaded version
 `$ make growth`
