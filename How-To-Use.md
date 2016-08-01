@@ -80,7 +80,7 @@ We will be going through this in a few steps:
 
 1. Second, we will configure BrainGrid to use a GPU (you've already seen how to do it with a single thread). And then we will run the simulation.
 
-1. Lastly, we will collect BrinGrid's output and examine a few ways one might actually visualize the data.
+1. Lastly, we will collect BrainGrid's output and examine a few ways one might actually visualize the data.
 
 Ready? Okay.
 
