@@ -121,15 +121,15 @@ The first set of parameters that BrainGrid expects out of this file is stored in
 
 The next set of parameters is the ModelParams. These parameters are specific to your model. Later, when we go through the "from scratch" example (where you will code up your own model using C++ to provide utmost flexibility), you will specify what goes here. But for now, we are using a built in model - specifically LIF (leaky integrate and fire), just to see what's expected. You must specify the:
 
-* **NeuronsParams**: This is an XML node in and of itself, which requires several items:
-    + **Iinject**: The interval of constant injected current. The number of seconds between each injection of current (TODO: Don't know exactly what this is: what neurons are getting this as input??)
-    + **Inoise**: Describes the background (noise) current, if you want some in your experiment (simulates realistic settings). TODO
-    + **Vthresh**: The threshold membrane voltage that must be reached before a neuron fires.
+* **NeuronsParams**: This is an XML node in and of itself, which requires several items. Each of these items is presented as a range, with the idea that each neuron will be chosen with random values from each of these intervals.
+    + **Iinject**: The interval of constant injected current. Each neuron will be randomly assigned a value from this interval on start (with a uniform distribution).
+    + **Inoise**: Describes the background (noise) current, if you want some in your experiment (simulates realistic settings). Each neuron will have a background noise current chosen from this range.
+    + **Vthresh**: The threshold membrane voltage that must be reached before a neuron fires; again, specified as a range of values from which each neuron will be chosen randomly.
     + **Vresting**: The resting membrane potential of a neuron.
-    + **Vreset**: TODO
-    + **Vinit**: TODO
-    + **starter_vthresh**: TODO
-    + **starter_vreset**: TODO
+    + **Vreset**: The voltage that a neuron gets reset to after firing.
+    + **Vinit**: The starting voltage of a neuron.
+    + **starter_vthresh**: In this particular model, there are endogenously active neurons called 'starter neurons', whose threshold voltage is drawn from this range. This range is set low enough that their noise can actually drive them to fire, so that there need not be any input into the neural net. You can of course, configure these neurons to be exactly the same as the other ones, but without then coding an input to the net, your net won't do anything.
+    + **starter_vreset**: The voltage to which a starter neuron gets reset after firing.
 
 * **SynapsesParams**: Another node that should be populated - though you'll note in this particular example, we aren't specifying anything about the synapses.
 
