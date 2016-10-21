@@ -1,8 +1,9 @@
-# Getting started with BrainGrid
+# Get started with BrainGrid
 
 BrainGrid is designed to be as easy to use as possible, but given its scope and flexibility, there are some tradeoffs. So, first things first:
 
 1. **NVIDIA**: If you want your simulator to run on GPUs, you MUST use an NVIDIA GPU that is CUDA capable. Check this [list](https://developer.nvidia.com/cuda-gpus). Of course, BrainGrid is totally open source, so if you really wanted, you could make an OpenCL version and use that. But for the speedups that we desire, we found that CUDA was the most reasonable way to go.
+
 2. **LINUX**: Currently, BrainGrid only works on Linux. Any distro that supports GNU-Make and your chosen NVIDIA graphics card (if going the GPU route) should work.
 
 ------
@@ -83,7 +84,7 @@ In order to get started with BrainGrid, you will need to build it from scratch, 
 
   Now your fork's `master` branch is in sync with the latest BrainGrid repo without losing your local changes!
 
-1. You are all set to use BrainGrid!
+5. You are all set to use BrainGrid!
 
 #### Part 2 - Contribute to BrainGrid
 
@@ -95,7 +96,7 @@ If you want to make changes and contribute to BrainGrid, we strongly recommend c
   $ git branch
 ```
 
-1. Create a new branch to work on [Why](https://help.github.com/articles/creating-and-deleting-branches-within-your-repository/)
+2. Create a new branch to work on [Why](https://help.github.com/articles/creating-and-deleting-branches-within-your-repository/)
 
 ```
   $ git checkout -b YOUR_BRANCH_NAME [BASE_BRANCH_NAME]
@@ -103,7 +104,7 @@ If you want to make changes and contribute to BrainGrid, we strongly recommend c
 
   (Note: BASE_BRANCH_NAME is optional and defaults to master)
 
-1. Commit and push the changes you made locally to your own Github repository
+3. Commit and push the changes you made locally to your own Github repository
 
 ```
   $ git status
@@ -112,7 +113,7 @@ If you want to make changes and contribute to BrainGrid, we strongly recommend c
   $ git push -u origin YOUR_BRANCH_NAME
 ```
 
-1. Open a pull request when you are ready to let us know about the changes you've pushed to your repo on Github: [How](https://help.github.com/articles/about-pull-requests/)
+4. Open a pull request when you are ready to let us know about the changes you've pushed to your repo on Github: [How](https://help.github.com/articles/about-pull-requests/)
 
 - Go to your forked BrainGrid repo page on GitHub. 
 - Click on **Pull Request** button in the repo header
@@ -121,9 +122,10 @@ If you want to make changes and contribute to BrainGrid, we strongly recommend c
 - Lastly, click on the green **Send pull request** button.
 - Once a pull request is sent, collaboraters can review and discuss the changes you made.
 
+------
 
 
----
+
 ---
 
 ## Running BrainGrid
