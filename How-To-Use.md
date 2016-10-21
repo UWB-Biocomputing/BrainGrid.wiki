@@ -3,23 +3,109 @@
 BrainGrid is designed to be as easy to use as possible, but given its scope and flexibility, there are some tradeoffs. So, first things first:
 
 1. NVIDIA! If you want your simulator to run on GPUs, you MUST use an NVIDIA GPU that is CUDA capable. Check this list: [[https://developer.nvidia.com/cuda-gpus]]. Of course, BrainGrid is totally open source, so if you really wanted, you COULD make an OpenCL version and use that. But for the speedups that we desire, we found that CUDA was the most reasonable way to go.
-1. LINUX! Currently, BrainGrid only works on linux. Any distro that supports GNU-Make and your chosen NVIDIA graphics card (if going the GPU route) should work.
 
+2. LINUX! Currently, BrainGrid only works on Linux. Any distro that supports GNU-Make and your chosen NVIDIA graphics card (if going the GPU route) should work.
+
+---
 ### Necessary Software
 In order to run BrainGrid, you will need the following software:
 * Linux (probably any distro is fine)
 * CUDA (only if you intend to use the GPU functionaility)
 * Matlab or Octave (only if you want to view the output files using our scripts)
 
-### Cloning the BrainGrid Repository
+---
+### Use BrainGrid Repository
 
 In order to get started with BrainGrid, you will need to build it from scratch, which means getting its source.
 
-```
-$ git clone https://github.com/UWB-Biocomputing/BrainGrid
-```
+###Part 1 - Fork and clone BrainGrid  
+1. Have your [Github](https://github.com/) account ready. Quickly go over our [Git Crash Course](https://github.com/UWB-Biocomputing/BrainGrid/wiki/Git-Crash-Course).
 
+2. To fork a repo, navigate to the [BrianGrid Github](https://github.com/UWB-Biocomputing/BrainGrid) page and click on the **Fork** button
 
+3. To clone the forked repo to your local machine: [How](https://help.github.com/articles/fork-a-repo/)
+   ```
+   $git clone https://github.com/YOUR_USERNAME/BrainGrid.git   
+   ```
+
+4. Set up origin & upstream to keep your forked repo in sync: [Why](https://help.github.com/articles/configuring-a-remote-for-a-fork/)
+
+- List the current configured remote repository for your fork. 
+
+  When a repo is cloned, the default remote **origin** is your fork on Github, not BrainGrid repo it was forked from.
+
+  ```	  
+  $ git remote -v 
+  origin  https://github.com/YOUR_USERNAME/public_html.git (fetch)
+  origin  https://github.com/YOUR_USERNAME/public_html.git (push)  ```  ```
+  ```
+
+- Set BrainGrid as your new remote **upstream** in order to keep your local copy in sync with the BrainGrid.
+  ```
+  $ git remote add upstream https://github.com/UWB-Biocomputing/BrainGrid.git
+  ```
+
+- Verify the new remote repository you've specified for your fork. 
+  ```
+  $ git remote -v
+  origin  https://github.com/YOUR_USERNAME/BrainGrid.git (fetch)
+  origin  https://github.com/YOUR_USERNAME/BrainGrid.git (push)
+  upstream        https://github.com/UWB-Biocomputing/BrainGrid.git (fetch)
+  upstream        https://github.com/UWB-Biocomputing/BrainGrid.git (push)
+  ```
+  if you want to see more detail, do:
+  ```
+  $ git remote show origin
+  $ git remote show upstream
+  ```
+
+- Syncing your fork by fetching from upstream BrainGrid repo: [How](https://help.github.com/articles/syncing-a-fork/) 
+
+  ```
+  $ git fetch upstream
+  ```
+  Merge the changes from `upstream/master` into your local `master` branch
+  ```
+  $ git checkout master
+  $ git merge upstream/master
+  ```
+  Now your fork's `master` branch is in sync with the latest BrainGrid repo without losing your local changes!
+
+5. You are all set to use BrainGrid!
+
+###Part 2 - Contribute to BrainGrid
+
+If you want to make changes and contribute to BrainGrid, we strongly recommend creating new branches on your end. This would make it easier for us to track changes and collaborate with other people.
+
+1. List all branches in the repo
+  ```
+  $ git branch
+  ```
+
+2. Create a new branch to work on [Why](https://help.github.com/articles/creating-and-deleting-branches-within-your-repository/)
+  ```
+  $ git checkout -b YOUR_BRANCH_NAME [BASE_BRANCH_NAME]
+  ```
+  (Note: BASE_BRANCH_NAME is optional and defaults to master)
+
+3. Commit and push the changes you made locally to your own Github repository
+  ```
+  $ git status
+  $ git add FILE_NAME
+  $ git commit -m “MESSAGE”
+  $ git push -u origin YOUR_BRANCH_NAME
+  ```
+
+4. Open a pull request when you are ready to let us know about the changes you've pushed to your repo on Github: [How](https://help.github.com/articles/about-pull-requests/)
+
+- Go to your forked BrainGrid repo page on GitHub. 
+- Click on **Pull Request** button in the repo header
+- Click on the **Head Branch** dropdown and pick the branch you wish to merge with.
+- Enter the **title** and **description** for your pull request. 
+- Lastly, click on the green **Send pull request** button.
+- Once a pull request is sent, collaboraters can review and discuss the changes you made.
+
+---
 ## Running BrainGrid
 
 ### Quick Start/Sanity Test
