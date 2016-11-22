@@ -123,7 +123,7 @@ As a quick start and sanity test, let's run a small, prepackaged simulation. Fol
 
 2. Unless you have the necessary **HDF5** stuff installed, go into the Makefile and set **CUSEHDF5** to "no" to use default XML output. 
    - HDF5 is useful for making the data analysis easier for Matlab, which has native HDF5 support, after a simulation - especially a very long one; but it is fine to use the default XML output.
-3. Compile the single threaded version
+   - If you like to use HDF5 or have issues with using HDF5, see [Getting BrainGrid working with HDF5](https://github.com/UWB-Biocomputing/BrainGrid/wiki/Getting-BrainGrid-working-with-HDF5)
 
    ```
    $ make growth
