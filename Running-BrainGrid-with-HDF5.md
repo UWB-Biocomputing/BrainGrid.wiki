@@ -52,8 +52,10 @@ At this point you should be able to compile and run BrainGrid. However, we have 
 
   First, make sure your HDF5 library files are indeed under your **H5LIBDIR**. You should be able to find files like *libhdf5_cpp.a*, *libhdf5_hl.a*, *libhdf5_hl_cpp.a* inside your library directory.
 
-  Then change **LD** linker variable under *Build Tools* from g++ to **h5c++**. The compiler helper script h5c++ takes care of specifying where the HDF5 header files and libraries are on the command line.
+  Then change **LD** linker variable under *Build Tools* from g++ to **h5c++**. 
 
   ```
   LD = h5c++
   ```
+
+  The compiler helper script [h5c++](https://support.hdfgroup.org/HDF5/doc_resource/doc167/Tools.html#Tools-H5C++) takes care of specifying where the HDF5 header files and libraries are on the command line which should fix the problem. For more HDF5 tools, see [HDF5 Reference Manual](https://support.hdfgroup.org/HDF5/doc_resource/doc167/RM_H5Front.html)
