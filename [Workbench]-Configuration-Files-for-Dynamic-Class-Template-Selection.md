@@ -1,0 +1,52 @@
+To support the dynamic class template selection in the Workbench, two XML Configuration files were created.
+
+1. BaseTemplateConfig.xml
+--------------------------
+BaseTemplateConfig.xml stores the information of the base template, which is the container for all the parameter classes. A sample BaseTemplateConfig.xml is shown below.
+***
+`<?xml version="1.0" encoding="UTF-8"?>
+<BaseTemplateConfig templatePath="BaseTemplates/BaseTemplateDefault.xml" allParamsClassesConfigFilePath="ParamsClassTemplateConfig/AllParamsClasses.xml">
+    <ParamsClassesType name = "NeuronsParamsClasses" nodePath="/BGSimParams/ModelParams/NeuronsParams"/>
+    <ParamsClassesType name = "SynapsesParamsClasses" nodePath="/BGSimParams/ModelParams/SynapsesParams"/>
+    <ParamsClassesType name = "ConnectionsParamsClasses" nodePath="/BGSimParams/ModelParams/ConnectionsParams"/>
+    <ParamsClassesType name = "LayoutParamsClasses" nodePath="/BGSimParams/ModelParams/LayoutParams"/>
+</BaseTemplateConfig>`
+***
+
+"BaseTemplateConfig" node is the root node. The "templatePath" attribute defines the relative path to the base template.
+The "allParamsClassesConfigFilePath" attribute stores the relative path to the parameter classes configuration file which contains all parameter class types, names and template file paths.
+
+The subnode "ParamsClassesType" defines what parameter class types are in the base template. The "name" attribute is the name of the class type, which is also in the parameter classes configuration file. The "nodePath" attribute defines the node location in the base template file to place the param class template. The path is defined by XPath(https://www.w3schools.com/xml/xml_xpath.asp).
+
+2. AllParamsClasses.xml
+--------------------------
+!!continue!!!
+<?xml version="1.0" encoding="UTF-8"?>
+<AllParamsClasses
+    xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance'
+    xsi:noNamespaceSchemaLocation='AllParamsClasses.xsd'>
+    <NeuronsParamsClasses name="NeuronsParamsClasses" templateDirectory="ParamsClassTemplateConfig/NeuronsParamsClass/">
+        <ParamsClass name="ALLLIFNeurons" templateFileName="AllLIFNeurons.xml"/>
+        <ParamsClass name="NeuronsParamsClass1" templateFileName="NeuronsParamsClass1.xml"/>
+        <ParamsClass name="NeuronsParamsClass2" templateFileName="NeuronsParamsClass2.xml"/>
+    </NeuronsParamsClasses>
+    <SynapsesParamsClasses name="SynapsesParamsClasses" templateDirectory="ParamsClassTemplateConfig/SynapsesParamsClass/">
+        <ParamsClass name="AllDSSynapses" templateFileName="AllDSSynapses.xml"/>
+        <ParamsClass name="SynapsesParamsClass1" templateFileName="SynapsesParamsClass1.xml"/>
+        <ParamsClass name="SynapsesParamsClass2" templateFileName="SynapsesParamsClass2.xml"/>
+    </SynapsesParamsClasses>
+    <ConnectionsParamsClasses name="ConnectionsParamsClasses" templateDirectory="ParamsClassTemplateConfig/ConnectionsParamsClass/">
+        <ParamsClass name="ConnGrowth" templateFileName="ConnGrowth.xml"/>
+        <ParamsClass name="ConnectionsParamsClass1" templateFileName="ConnectionsParamsClass1.xml"/>
+        <ParamsClass name="ConnectionsParamsClass2" templateFileName="ConnectionsParamsClass2.xml"/>
+    </ConnectionsParamsClasses>
+    <LayoutParamsClasses name="LayoutParamsClasses" templateDirectory="ParamsClassTemplateConfig/LayoutParamsClass/">
+        <ParamsClass name="FixedLayout" templateFileName="FixedLayout.xml"/>
+        <ParamsClass name="LayoutParamsClass1" templateFileName="LayoutParamsClass1.xml"/>
+        <ParamsClass name="LayoutParamsClass2" templateFileName="LayoutParamsClass2.xml"/>
+    </LayoutParamsClasses>
+</AllParamsClasses>
+
+1. templateDirectory: the directory to store all of the param class template files for a params class type
+2. ParamsClass:name: the name of the param class
+3. ParamsClass:templateFileName: name of the file in the templateDirecotory to store the param class template.
