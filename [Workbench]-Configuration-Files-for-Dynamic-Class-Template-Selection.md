@@ -47,5 +47,6 @@ AllParamsClasses.xml is the parameter classes configuration file mentioned in Ba
         <ParamsClass name="LayoutParamsClass2" templateFileName="LayoutParamsClass2.xml"/>
     </LayoutParamsClasses>
 </AllParamsClasses>`
+***
 
 "AllParamsClasses" node is the root node, whose sub-nodes are the parameter class types - NeuronsParamsClasses, SynapsesParamsClasses, ConnectionParamsClasses and LayoutParamsClasses. The "templateDirectory" attribute defines the relative path of the directory, containing all the classes in a parameter class type. The "name" attribute in the "ParamClass" node defines the name of the parameter class. The "templateFileName" attribute is the file name of the template in the "templateDirectory".
