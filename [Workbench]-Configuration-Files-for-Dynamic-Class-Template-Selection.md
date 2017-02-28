@@ -16,12 +16,13 @@ BaseTemplateConfig.xml stores the information of the base template, which is the
 "BaseTemplateConfig" node is the root node. The "templatePath" attribute defines the relative path to the base template.
 The "allParamsClassesConfigFilePath" attribute stores the relative path to the parameter classes configuration file which contains all parameter class types, names and template file paths.
 
-The subnode "ParamsClassesType" defines what parameter class types are in the base template. The "name" attribute is the name of the class type, which is also in the parameter classes configuration file. The "nodePath" attribute defines the node location in the base template file to place the param class template. The node location is defined by XPath(https://www.w3schools.com/xml/xml_xpath.asp).
+The subnode "ParamsClassesType" defines what parameter class types are in the base template. The "name" attribute is the name of the class type, which is also in the parameter classes configuration file. The "nodePath" attribute defines the node location in the base template file to place the param class template. The node location is defined by XPath (https://www.w3schools.com/xml/xml_xpath.asp).
 
 2. AllParamsClasses.xml
 --------------------------
-!!continue!!!
-<?xml version="1.0" encoding="UTF-8"?>
+AllParamsClasses.xml is the parameter classes configuration file mentioned in BaseTemplateConfig.xml. It stores all the Parameter classes information. A sample AllParamsClasses.xml is shown below.
+***
+`<?xml version="1.0" encoding="UTF-8"?>
 <AllParamsClasses
     xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance'
     xsi:noNamespaceSchemaLocation='AllParamsClasses.xsd'>
@@ -45,8 +46,6 @@ The subnode "ParamsClassesType" defines what parameter class types are in the ba
         <ParamsClass name="LayoutParamsClass1" templateFileName="LayoutParamsClass1.xml"/>
         <ParamsClass name="LayoutParamsClass2" templateFileName="LayoutParamsClass2.xml"/>
     </LayoutParamsClasses>
-</AllParamsClasses>
+</AllParamsClasses>`
 
-1. templateDirectory: the directory to store all of the param class template files for a params class type
-2. ParamsClass:name: the name of the param class
-3. ParamsClass:templateFileName: name of the file in the templateDirecotory to store the param class template.
+"AllParamsClasses" node is the root node, whose sub-nodes are the parameter class types - NeuronsParamsClasses, SynapsesParamsClasses, ConnectionParamsClasses and LayoutParamsClasses. The "templateDirectory" attribute defines the relative path of the directory, containing all the classes in a parameter class type. The "name" attribute in the "ParamClass" node defines the name of the parameter class. The "templateFileName" attribute is the file name of the template in the "templateDirectory".
