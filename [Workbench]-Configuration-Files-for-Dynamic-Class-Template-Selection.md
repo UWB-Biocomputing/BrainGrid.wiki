@@ -16,7 +16,7 @@ BaseTemplateConfig.xml stores the information of the base template, which is the
 "BaseTemplateConfig" node is the root node. The "templatePath" attribute defines the relative path to the base template.
 The "allParamsClassesConfigFilePath" attribute stores the relative path to the parameter classes configuration file which contains all parameter class types, names and template file paths.
 
-The subnode "ParamsClassesType" defines what parameter class types are in the base template. The "name" attribute is the name of the class type, which is also in the parameter classes configuration file. The "nodePath" attribute defines the node location in the base template file to place the param class template. The path is defined by XPath(https://www.w3schools.com/xml/xml_xpath.asp).
+The subnode "ParamsClassesType" defines what parameter class types are in the base template. The "name" attribute is the name of the class type, which is also in the parameter classes configuration file. The "nodePath" attribute defines the node location in the base template file to place the param class template. The node location is defined by XPath(https://www.w3schools.com/xml/xml_xpath.asp).
 
 2. AllParamsClasses.xml
 --------------------------
