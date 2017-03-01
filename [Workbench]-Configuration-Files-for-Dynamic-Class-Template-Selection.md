@@ -4,13 +4,15 @@ To support the dynamic class template selection in the Workbench, two XML Config
 --------------------------
 BaseTemplateConfig.xml stores the information of the base template, which is the container for all the parameter classes. A sample BaseTemplateConfig.xml is shown below.
 ***
-`<?xml version="1.0" encoding="UTF-8"?\>
+```xml
+<?xml version="1.0" encoding="UTF-8"?\>
 <BaseTemplateConfig templatePath="BaseTemplates/BaseTemplateDefault.xml" allParamsClassesConfigFilePath="ParamsClassTemplateConfig/AllParamsClasses.xml"\>
     <ParamsClassesType name = "NeuronsParamsClasses" nodePath="/BGSimParams/ModelParams/NeuronsParams"/>
     <ParamsClassesType name = "SynapsesParamsClasses" nodePath="/BGSimParams/ModelParams/SynapsesParams"/>
     <ParamsClassesType name = "ConnectionsParamsClasses" nodePath="/BGSimParams/ModelParams/ConnectionsParams"/>
     <ParamsClassesType name = "LayoutParamsClasses" nodePath="/BGSimParams/ModelParams/LayoutParams"/>
-</BaseTemplateConfig>`
+</BaseTemplateConfig>
+```
 ***
 "BaseTemplateConfig" node is the root node. The "templatePath" attribute defines the relative path to the base template.
 The "allParamsClassesConfigFilePath" attribute stores the relative path to the parameter classes configuration file which contains all parameter class types, names and template file paths.
@@ -21,7 +23,8 @@ The subnode "ParamsClassesType" defines what parameter class types are in the ba
 --------------------------
 AllParamsClasses.xml is the parameter classes configuration file mentioned in BaseTemplateConfig.xml. It stores all the Parameter classes information. A sample AllParamsClasses.xml is shown below.
 ***
-`<?xml version="1.0" encoding="UTF-8"?>
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
 <AllParamsClasses
     xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance'
     xsi:noNamespaceSchemaLocation='AllParamsClasses.xsd'>
@@ -45,7 +48,8 @@ AllParamsClasses.xml is the parameter classes configuration file mentioned in Ba
         <ParamsClass name="LayoutParamsClass1" templateFileName="LayoutParamsClass1.xml"/>
         <ParamsClass name="LayoutParamsClass2" templateFileName="LayoutParamsClass2.xml"/>
     </LayoutParamsClasses>
-</AllParamsClasses>`
+</AllParamsClasses>
+```
 ***
 
 "AllParamsClasses" node is the root node, whose sub-nodes are the parameter class types - NeuronsParamsClasses, SynapsesParamsClasses, ConnectionParamsClasses and LayoutParamsClasses. The "templateDirectory" attribute defines the relative path of the directory, containing all the classes in a parameter class type. The "name" attribute in the "ParamClass" node defines the name of the parameter class. The "templateFileName" attribute is the file name of the template in the "templateDirectory".
