@@ -1,4 +1,4 @@
-### Fork and clone BrainGrid
+## Fork and clone BrainGrid
 
 First, if you are new to Github, get your [Github](https://github.com/) account ready and follow the below steps to download BrianGrid. You can also go over our [Git Crash Course](https://github.com/UWB-Biocomputing/BrainGrid/wiki/Git-Crash-Course) for some useful tips.
 
@@ -18,7 +18,7 @@ First, if you are new to Github, get your [Github](https://github.com/) account 
 
 Now that you have the entire BrainGrid repository, including all open branches. By default you will be on the `master` branch which is the most recent version (might be unstable). If you are a user, this should be the right branch for you. If you are a collaborator and wish to work on specific part of the BrainGrid, check out to your desired branch or create a new branch. 
 
-### Keep your forked BrainGrid in sync
+## Keep your forked BrainGrid in sync
 
 If you are forking the BrainGrid that is currently under development, you will want to sync your forked repo with our original repo from time to time to keep it up-to-date ([Why](https://help.github.com/articles/syncing-a-fork/)). Here is how to set up origin & upstream to keep your forked repo in sync: 
 
