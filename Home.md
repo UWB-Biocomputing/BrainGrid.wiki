@@ -1,7 +1,3 @@
-### Information on BrainGrid  
-[[Acknowledgements]]  
-[[FAQ]]   
-
 ### Current Information  
 [[Forum]]  
 [[Project Status 03 18 14]]  
